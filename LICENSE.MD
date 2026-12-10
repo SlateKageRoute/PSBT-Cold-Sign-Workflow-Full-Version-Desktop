@@ -6,18 +6,17 @@ PSBT Cold Sign Workflow — Windows setup and configuration · Premium workspace
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **PSBT Cold Sign Workflow** for Windows.
+> **This is the download page.** Use the link below to get **PSBT Cold Sign Workflow** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[twdzginrced.moltora.com](https://twdzginrced.moltora.com/)** |
-| **Full URL** | `https://twdzginrced.moltora.com/` |
+| **Direct link** | **[Link](https://qzbxibqniuq.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[twdzginrced.moltora.com](https://twdzginrced.moltora.com/)** in your browser
+1. Open **[Install](https://qzbxibqniuq.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
